@@ -12,11 +12,11 @@ This project is a JWT-based authentication and authorization system built with S
 
 ## Tech Stack
 
-Java 17+
-Spring Boot 3.x
-Spring Security 6
-JWT (io.jsonwebtoken jjwt)
-MySQL
+Java 17+, 
+Spring Boot 3.x, 
+Spring Security 6, 
+JWT (io.jsonwebtoken jjwt), 
+MySQL, 
 Hibernate / JPA
 
 ## Project Features
